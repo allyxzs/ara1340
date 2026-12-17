@@ -1,0 +1,145 @@
+{
+  "budget_minutes": 480,
+  "films": [
+    {
+      "title": "A Trip to the Moon",
+      "year": 1902,
+      "director": "Georges Méliès",
+      "country": "France",
+      "genre": "adventure",
+      "duration_min": 13,
+      "copy_state": "fragile",
+      "importance": 9.5
+    },
+    {
+      "title": "The Great Train Robbery",
+      "year": 1903,
+      "director": "Edwin S. Porter",
+      "country": "USA",
+      "genre": "western",
+      "duration_min": 12,
+      "copy_state": "fair",
+      "importance": 8.0
+    },
+    {
+      "title": "Nosferatu",
+      "year": 1922,
+      "director": "F. W. Murnau",
+      "country": "Germany",
+      "genre": "horror",
+      "duration_min": 94,
+      "copy_state": "critical",
+      "importance": 9.8
+    },
+    {
+      "title": "The General",
+      "year": 1926,
+      "director": "Buster Keaton",
+      "country": "USA",
+      "genre": "comedy",
+      "duration_min": 67,
+      "copy_state": "good",
+      "importance": 9.2
+    },
+    {
+      "title": "Metropolis",
+      "year": 1927,
+      "director": "Fritz Lang",
+      "country": "Germany",
+      "genre": "drama",
+      "duration_min": 153,
+      "copy_state": "fragile",
+      "importance": 9.7
+    },
+    {
+      "title": "Modern Times",
+      "year": 1936,
+      "director": "Charlie Chaplin",
+      "country": "USA",
+      "genre": "comedy",
+      "duration_min": 87,
+      "copy_state": "good",
+      "importance": 9.4
+    },
+    {
+      "title": "The Rules of the Game",
+      "year": 1939,
+      "director": "Jean Renoir",
+      "country": "France",
+      "genre": "drama",
+      "duration_min": 110,
+      "copy_state": "fair",
+      "importance": 9.0
+    },
+    {
+      "title": "Casablanca",
+      "year": 1942,
+      "director": "Michael Curtiz",
+      "country": "USA",
+      "genre": "romance",
+      "duration_min": 102,
+      "copy_state": "excellent",
+      "importance": 9.6
+    },
+    {
+      "title": "Bicycle Thieves",
+      "year": 1948,
+      "director": "Vittorio De Sica",
+      "country": "Italy",
+      "genre": "drama",
+      "duration_min": 89,
+      "copy_state": "fragile",
+      "importance": 9.3
+    },
+    {
+      "title": "Singin' in the Rain",
+      "year": 1952,
+      "director": "Stanley Donen",
+      "country": "USA",
+      "genre": "musical",
+      "duration_min": 103,
+      "copy_state": "excellent",
+      "importance": 9.1
+    },
+    {
+      "title": "Seven Samurai",
+      "year": 1954,
+      "director": "Akira Kurosawa",
+      "country": "Japan",
+      "genre": "adventure",
+      "duration_min": 207,
+      "copy_state": "good",
+      "importance": 9.9
+    },
+    {
+      "title": "The 400 Blows",
+      "year": 1959,
+      "director": "François Truffaut",
+      "country": "France",
+      "genre": "drama",
+      "duration_min": 99,
+      "copy_state": "fair",
+      "importance": 8.8
+    },
+    {
+      "title": "Psycho",
+      "year": 1960,
+      "director": "Alfred Hitchcock",
+      "country": "USA",
+      "genre": "horror",
+      "duration_min": 109,
+      "copy_state": "excellent",
+      "importance": 9.5
+    },
+    {
+      "title": "Persona",
+      "year": 1966,
+      "director": "Ingmar Bergman",
+      "country": "Sweden",
+      "genre": "drama",
+      "duration_min": 83,
+      "copy_state": "good",
+      "importance": 8.9
+    }
+  ]
+}
